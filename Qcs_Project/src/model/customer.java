@@ -5,11 +5,11 @@ public class customer {
     private int id;
     private String name;
 
-    public Customer() {
+    public customer() {
 
     }
 
-    public Customer(int id, String name) {
+    public customer(int id, String name) {
         this.id = id;
         this.name = name;
     }
@@ -32,7 +32,7 @@ public class customer {
 
     @Override
     public String toString() {
-        return "Customer{" +
+        return "customer{" +
                 "id=" + id +
                 ", name='" + name + '\'' +
                 '}';
